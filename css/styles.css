@@ -1,0 +1,6 @@
+.titulo{
+    font-family: "Playfair", serif;
+    font-weight: bold;
+    font-size: 5rem;
+    letter-spacing: -2px; /* Junta las letras para un efecto de bloque masivo */
+  }
